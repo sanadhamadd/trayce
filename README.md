@@ -4,6 +4,10 @@
 
 It won the **IE University Challenge 2026**, out of 70+ teams and 500+ third-year students. This repository holds the interactive demo, which I built as a mobile-first web app in React and TypeScript.
 
+## Watch the film
+
+https://github.com/user-attachments/assets/316aea78-9c13-4f56-adf2-bedef4eb3a9d
+
 ## The problem
 
 In Madrid, many low-income families rely on school lunches to feed their children. For some, it is the only full meal of the day. But served is not the same as eaten. Children leave much of it on the tray, so the food is wasted and the nutrition their families are counting on never reaches them.
