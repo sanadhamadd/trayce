@@ -1,6 +1,6 @@
 import puppeteer from 'puppeteer-core';
 import { readFileSync } from 'node:fs';
-const qr = readFileSync('../schoolcanteen-qr.svg', 'utf8');
+const qr = readFileSync('../trayce-qr.svg', 'utf8');
 const font = readFileSync('node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2').toString('base64');
 const html = `<html><head><style>
 @font-face{font-family:Inter;src:url(data:font/woff2;base64,${font});font-weight:100 900}
@@ -19,7 +19,7 @@ h1{position:absolute;top:130px;left:120px;font-size:118px;font-weight:800;letter
 .band{position:absolute;left:0;right:0;bottom:0;height:150px;background:#C1693F;color:#fff;display:flex;align-items:center;justify-content:center;gap:24px;font-size:44px;font-weight:700}
 .band svg{width:64px;height:64px}
 </style></head><body>
-<div class="brand">SchoolCanteen</div>
+<div class="brand">trayce.</div>
 <h1>Try it yourself</h1>
 <div class="sub">a 2-minute interactive demo, live on your phone</div>
 <div class="steps">
@@ -27,9 +27,9 @@ h1{position:absolute;top:130px;left:120px;font-size:118px;font-weight:800;letter
  <div class="st"><div class="n">2</div><div><b>Scan the QR code</b><span>Open your phone camera and point it at the code.</span></div></div>
  <div class="st"><div class="n">3</div><div><b>Slide to scan your first tray</b><span>No app to install, no sign-up.</span></div></div>
 </div>
-<div class="card"><div class="qr">${qr}</div><div class="url">sanadhamadd.github.io/schoolcanteen</div></div>
+<div class="card"><div class="qr">${qr}</div><div class="url">sanadhamadd.github.io/trayce</div></div>
 <div class="band"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M2.5 9a14 14 0 0 1 19 0M6 12.5a9 9 0 0 1 12 0M9.2 16a4.5 4.5 0 0 1 5.6 0"/><circle cx="12" cy="19.3" r="1" fill="#fff"/></svg>Please connect to the IE Students Wi-Fi before scanning</div>
 </body></html>`;
 const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 const p = await b.newPage(); await p.setViewport({ width: 1920, height: 1080 }); await p.setContent(html, { waitUntil: 'networkidle0' });
-await p.screenshot({ path: '../schoolcanteen-qr-slide.png' }); await b.close(); console.log('ok');
+await p.screenshot({ path: '../trayce-qr-slide.png' }); await b.close(); console.log('ok');

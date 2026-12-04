@@ -38,7 +38,7 @@ export default function Welcome({ onStart }: { onStart: () => void }) {
 
   return (
     <div className={'welcome' + (state === 'done' ? ' launching' : '')}>
-      <div className="w-top"><div className="brand"><Logo /> SchoolCanteen</div><span className="w-tag">Live demo</span></div>
+      <div className="w-top"><div className="brand"><Logo /> trayce.</div><span className="w-tag">Live demo</span></div>
 
       <div className="w-hero">
         <div className="w-vf" style={{ transform: `scale(${1 + p * 0.04})` }}>

@@ -82,7 +82,7 @@ export default function App() {
       <div className="statusbar"><span>12:41</span><span className="island" /><span className="sb-r"><i className="sig" />5G<i className="bat" /></span></div>
       <header className="hdr">
         <div><div className="kicker">{head[0]}</div><h1 className="title">{head[1]}</h1></div>
-        <button className="avatar" onClick={() => { buzz(); setSheet(true); }} aria-label="About this demo">SC</button>
+        <button className="avatar" onClick={() => { buzz(); setSheet(true); }} aria-label="About this demo">t.</button>
       </header>
       <Stepper tab={tab} saved={saved} sent={!!saved.sent[recipeDish]} go={go} />
       <main className="scroll" ref={scrollRef}>
@@ -497,7 +497,7 @@ function Sheet({ c, close, reset }: { c: Ctx; close: () => void; reset: () => vo
   return <div className="sheet-bg" onClick={close}>
     <div className="sheet" onClick={e => e.stopPropagation()}>
       <div className="grab" />
-      <div className="brand"><Logo /> SchoolCanteen</div>
+      <div className="brand"><Logo /> trayce.</div>
       <h2 className="h-big">Served <span className="neq">≠</span> Eaten</h2>
       <p className="muted">We measure what children actually eat, learn why they leave healthy dishes, and help the kitchen fix them.</p>
       <div className="label">Your demo · {done}/5 done</div>
@@ -528,7 +528,7 @@ function Stage({ children, caption: [tag, head, sub] }: { children: ReactNode; c
   useEffect(() => { const f = () => setScale(Math.min(1, (window.innerHeight - 48) / 860)); f(); window.addEventListener('resize', f); return () => window.removeEventListener('resize', f); }, []);
   return <div className="stage">
     <section className="pitch">
-      <div className="brand"><Logo /> SchoolCanteen</div>
+      <div className="brand"><Logo /> trayce.</div>
       <h1 className="pitch-h">Served <span className="neq">≠</span> Eaten</h1>
       <div className="pitch-cap" key={head}>{tag && <span className="tagpill">{tag}</span>}<h2>{head}</h2><p>{sub}</p></div>
       <div className="qr"><img src="qr.svg" alt="QR code to open this demo" /><span>Scan to try it on<br />your phone</span></div>
